@@ -5,7 +5,10 @@ body {
 }
 
 body {
-    background-color: #f0f0f0;
+    background-image: url(bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .bg {
@@ -13,10 +16,11 @@ body {
     top: 4em;
     bottom: 4em;
     left: 50%;
-    width: min(960px, calc(100% - 30em));
+    width: min(960px, calc(100% - 8vw));
     transform: translateX(-50%);
     box-shadow: 0 0 20px #6a6a6a;
-    background-color: white;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.8);
 }
 
 .main {
@@ -34,8 +38,8 @@ body {
 }
 
 .avatar {
-    width: 5em;
-    height: 5em;
+    width: 8em;
+    height: 8em;
     max-width: 100%;
     display: block;
     margin: 0 auto;
@@ -70,17 +74,7 @@ body {
     font-weight: bold;
 }
 
-@media (max-width: 900px) {
-    .bg {
-        width: calc(100% - 8vw);
-    }
-}
-
 @media (max-width: 600px) {
-    body {
-        background-color: white;
-    }
-
     .bg {
         position: relative;
         inset: auto;
@@ -89,6 +83,7 @@ body {
         min-height: 100dvh;
         transform: none;
         box-shadow: none;
+        border-radius: 0;
     }
 
     .main {
